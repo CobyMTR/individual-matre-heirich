@@ -2,7 +2,7 @@ package s03.discussion;
 
 public class DataType {
 
-    static void main(String[] args) {
+    static void main(String[] args) {   
         boolean isActive = true;
         char middleInitial = 'I';
         byte num = 100;

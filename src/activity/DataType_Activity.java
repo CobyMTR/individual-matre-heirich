@@ -4,7 +4,7 @@ public class DataType_Activity {
     static void main() {
         String studentName = "Heirich Matre";
         char section = 'A';
-        byte studentAge = 20;
+        byte studentAge = 20    ;
         short yearLevel = 2;
         int enrollmentCount = 1500;
         long worldPopulation = 8000000000L;
